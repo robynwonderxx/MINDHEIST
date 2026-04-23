@@ -675,6 +675,47 @@ a.link-internal::before,
   padding: 0.4em;
   width: 100%;
   margin-top: 0.5em;
+}
+
+#ui-bar-toggle {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  position: fixed !important;
+  top: 0.5em !important;
+  left: 0.5em !important;
+
+  z-index: 99999 !important;
+}
+#ui-bar {
+  z-index: 1000;
+}
+#ui-bar-toggle {
+  z-index: 10001;
+}
+#ui-bar-toggle {
+  background: rgba(0, 0, 0, 0.85);
+  border: 1px solid #00ff88;
+  color: #00ff88;
+
+  width: 2.2em;
+  height: 2.2em;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 3px;
+
+  box-shadow: 0 0 10px rgba(0,255,120,0.4);
+
+  cursor: pointer;
+}
+
+#ui-bar-toggle:hover {
+  background: rgba(0, 255, 120, 0.15);
+  box-shadow: 0 0 14px rgba(0,255,120,0.8);
 }</style><script role="script" id="twine-user-script" type="text/twine-javascript">// adds autosaves - tag a passage 'autosave' to trigger saving
 Config.saves.autosave = true;
 
